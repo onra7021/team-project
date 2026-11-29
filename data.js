@@ -46,7 +46,7 @@ const APP = (() => {
     },
 
     band: {
-      member: "TEAM 03",
+      member: "남윤희",
       genre: "ROCK · METAL",
       title: "소음과 선율 사이",
       symbol: "✦",
