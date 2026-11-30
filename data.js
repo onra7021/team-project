@@ -315,6 +315,14 @@ const APP = (() => {
                        rel="noopener noreferrer">▶ 듣기</a>`
                   : `<span class="not-ready">등록 예정</span>`
                 }
+              ${track.recommended ? `
+                <button
+                  type="button"
+                  class="delete-track"
+                  data-index="${i}">
+                  삭제
+                </button>
+              ` : ""}
               </li>
             `;
           }).join("")}
@@ -413,12 +421,32 @@ const APP = (() => {
         playlist.tracks.push({
           title: title,
           artist: artist,
-          url: url
+          url: url,
+          recommended: true
         });
 
         renderPlaylist(container, id);
 
         alert("추천곡이 추가되었습니다!");
+      });
+    container.querySelectorAll(".delete-track")
+      .forEach((button) => {
+        button.addEventListener("click", () => {
+
+          const index = Number(button.dataset.index);
+
+          if (!playlist.tracks[index]?.recommended) {
+            return;
+          }
+
+          if (!confirm("이 추천곡을 삭제하시겠습니까?")) {
+            return;
+          }
+
+          playlist.tracks.splice(index, 1);
+
+          renderPlaylist(container, id);
+        });
       });
   }
 
