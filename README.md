@@ -34,7 +34,7 @@
 ![음악 취향 테스트 결과 2](images/testresultpage2.png)
 
 ## 실행방법
-https://github.com/onra7021/team-project.git
+https://onra7021.github.io/team-project/
 
 ## 사용한 오픈소스
 사용한 오픈소스 없음.
