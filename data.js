@@ -75,8 +75,8 @@ const APP = (() => {
         { title: "아이와 나의 바다", artist: "아이유", url: "https://www.youtube.com/watch?v=VEHsGajcuXE" },
         { title: "미안해 미워해 사랑해", artist: "크러쉬", url: "https://www.youtube.com/watch?v=UIDha6_mBNA" },
         { title: "잘 지내자, 우리", artist: "로이킴", url: "https://www.youtube.com/watch?v=MbSAeRQl0Xw" },
-        { title: "네 번째 곡 입력", artist: "가수 이름", url: "" },
-        { title: "다섯 번째 곡 입력", artist: "가수 이름", url: "" }
+        { title: "생각을 멈추다 보면", artist: "최유리", url: "https://www.youtube.com/watch?v=TUDsVaezoKU" },
+        { title: "봄이 와도", artist: "로이킴", url: "https://www.youtube.com/watch?v=w5YiTsKKHAA&list=RDw5YiTsKKHAA&start_radio=1" }
         
       ],
       embedUrl: ""
