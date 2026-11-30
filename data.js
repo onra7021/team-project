@@ -355,6 +355,26 @@ const APP = (() => {
           </div>
         </div>
         ${renderTracks(playlist)}
+        <div class="recommend-box">
+         <div class="recommend-icon">♫</div>
+
+         <h3>당신의 취향도 들려주세요!</h3>
+
+         <p>이 플레이리스트에 어울리는 노래를 추천해 주세요.</p>
+
+        <input id="song-title" type="text"
+               placeholder="노래 제목">
+
+        <input id="song-artist" type="text"
+               placeholder="가수 이름">
+
+        <input id="song-url" type="url"
+               placeholder="유튜브 링크">
+
+        <button id="recommend-button" type="button">
+          + 노래 추천하기
+        </button>
+      </div>
       </div>
     `;
   }
