@@ -10,7 +10,7 @@ const APP = (() => {
 
   const playlists = {
     groove: {
-      member: "TEAM 01",
+      member: "김보미",
       genre: "R&B · SOUL",
       title: "매력적인 그루브",
       symbol: "☾",
@@ -28,7 +28,7 @@ const APP = (() => {
     },
 
     beat: {
-      member: "TEAM 02",
+      member: "신아정",
       genre: "Trend · POP",
       title: "오늘은 볼륨을 높여",
       symbol: "✷",
@@ -46,7 +46,7 @@ const APP = (() => {
     },
 
     band: {
-      member: "TEAM 03",
+      member: "남윤희",
       genre: "ROCK · METAL",
       title: "소음과 선율 사이",
       symbol: "✦",
@@ -64,7 +64,7 @@ const APP = (() => {
     },
 
     mellow: {
-      member: "TEAM 04",
+      member: "서윤희",
       genre: "BALLAD · ACOUSTIC",
       title: "마음에 머무는 멜로디",
       symbol: "♡",
