@@ -377,6 +377,49 @@ const APP = (() => {
       </div>
       </div>
     `;
+     container.querySelector("#recommend-button")
+      .addEventListener("click", () => {
+
+        const title = document
+          .getElementById("song-title").value.trim();
+
+        const artist = document
+          .getElementById("song-artist").value.trim();
+
+        const url = document
+          .getElementById("song-url").value.trim();
+
+        if (!title || !artist || !url) {
+          alert("모든 항목을 입력해 주세요!");
+          return;
+        }
+
+        try {
+          const link = new URL(url);
+
+          if (
+            link.protocol !== "https:" ||
+            !["youtube.com", "www.youtube.com",
+              "youtu.be", "music.youtube.com"]
+              .includes(link.hostname)
+          ) {
+            throw new Error();
+          }
+        } catch {
+          alert("올바른 유튜브 링크를 입력해 주세요.");
+          return;
+        }
+
+        playlist.tracks.push({
+          title: title,
+          artist: artist,
+          url: url
+        });
+
+        renderPlaylist(container, id);
+
+        alert("추천곡이 추가되었습니다!");
+      });
   }
 
   return {
