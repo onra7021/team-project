@@ -76,7 +76,7 @@ const APP = (() => {
         { title: "미안해 미워해 사랑해", artist: "크러쉬", url: "https://www.youtube.com/watch?v=UIDha6_mBNA" },
         { title: "잘 지내자, 우리", artist: "로이킴", url: "https://www.youtube.com/watch?v=MbSAeRQl0Xw" },
         { title: "생각을 멈추다 보면", artist: "최유리", url: "https://www.youtube.com/watch?v=TUDsVaezoKU" },
-        { title: "봄이 와도", artist: "로이킴", url: "https://www.youtube.com/watch?v=w5YiTsKKHAA&list=RDw5YiTsKKHAA&start_radio=1" }
+        { title: "봄이 와도", artist: "로이킴", url: "https://www.youtube.com/watch?v=w5YiTsKKHAA" }
         
       ],
       embedUrl: ""
