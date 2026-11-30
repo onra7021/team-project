@@ -76,7 +76,7 @@ const APP = (() => {
         { title: "미안해 미워해 사랑해", artist: "크러쉬", url: "https://www.youtube.com/watch?v=UIDha6_mBNA" },
         { title: "잘 지내자, 우리", artist: "로이킴", url: "https://www.youtube.com/watch?v=MbSAeRQl0Xw" },
         { title: "생각을 멈추다 보면", artist: "최유리", url: "https://www.youtube.com/watch?v=TUDsVaezoKU" },
-        { title: "봄이 와도", artist: "로이킴", url: "https://www.youtube.com/watch?v=w5YiTsKKHAA&list=RDw5YiTsKKHAA&start_radio=1" }
+        { title: "봄이 와도", artist: "로이킴", url: "https://www.youtube.com/watch?v=w5YiTsKKHAA" }
         
       ],
       embedUrl: ""
@@ -354,22 +354,6 @@ const APP = (() => {
             </div>
           </div>
         </div>
-
-        ${embed
-          ? `<iframe
-               class="music-player"
-               src="${escapeHTML(embed)}"
-               title="플레이리스트 재생"
-               allow="encrypted-media; picture-in-picture"
-               allowfullscreen>
-             </iframe>`
-          : `<div class="player-placeholder">
-               <div>♫</div>
-               <strong>플레이리스트 전체 감상</strong>
-               <p>재생목록을 등록하면 이곳에서 음악을 들을 수 있어요.</p>
-             </div>`
-        }
-
         ${renderTracks(playlist)}
       </div>
     `;
