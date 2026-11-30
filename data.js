@@ -354,22 +354,6 @@ const APP = (() => {
             </div>
           </div>
         </div>
-
-        ${embed
-          ? `<iframe
-               class="music-player"
-               src="${escapeHTML(embed)}"
-               title="플레이리스트 재생"
-               allow="encrypted-media; picture-in-picture"
-               allowfullscreen>
-             </iframe>`
-          : `<div class="player-placeholder">
-               <div>♫</div>
-               <strong>플레이리스트 전체 감상</strong>
-               <p>재생목록을 등록하면 이곳에서 음악을 들을 수 있어요.</p>
-             </div>`
-        }
-
         ${renderTracks(playlist)}
       </div>
     `;
