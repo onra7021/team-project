@@ -1064,3 +1064,27 @@ footer {
     flex-direction: column;
   }
 }
+/* 추천곡 삭제 버튼 */
+
+.delete-track {
+  padding: 8px 14px;
+  margin-left: 8px;
+  border: 1px solid #ead4d4;
+  border-radius: 8px;
+  background: #fff1f1;
+  color: #b65c5c;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-track:hover {
+  background: #b65c5c;
+  color: white;
+}
+
+.delete-track:active {
+  transform: scale(0.96);
+}
